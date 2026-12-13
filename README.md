@@ -55,7 +55,7 @@ This repository is intended for **research and methodological evaluation only**,
 
 ## 7. Manuscript and citation
 
-A manuscript describing the LLM comparison and decision-level fusion is being prepared for the 11th International Workshop on Health Intelligence (**W3PHIAI-27**). We will add the finalized preprint or publication citation here when available. 
+A manuscript describing the LLM comparison and decision-level fusion has been accepted by the 11th International Workshop on Health Intelligence (**W3PHIAI-27**) and will be published by Springer book “Studies in Computational Intelligence” serie. We will add the finalized publication citation here when available. 
 
 If you use this repository, please cite the associated manuscript once published and acknowledge the original dataset providers.
 
